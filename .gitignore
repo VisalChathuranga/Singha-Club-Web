@@ -1,0 +1,80 @@
+# Root-level (not pushed to repo)
+.claude/
+docs/
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build / output
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel/
+
+# Environment / secrets (keep example templates)
+.env
+.env.*
+!.env.example
+!.env.minimal
+
+# Debug / logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Testing
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js generated
+next-env.d.ts
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# WhatsApp / OpenWA session & cache
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Runtime data & uploads
+data/
+media/
+uploads/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker local
+.docker/
+
+# Misc
+*.bak
+*.tmp
+*.temp
+.worktrees/
+.agent/
